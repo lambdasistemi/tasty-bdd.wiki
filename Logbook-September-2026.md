@@ -1,5 +1,7 @@
 # September 2026
 
+> **Week of Monday 7th** — The package is modernized for GHC 9.12.3 and Nix, moved to the lambdasistemi organization, and prepared as Hackage candidate 0.1.0.2 with its documentation. By the weekend CI also guards the published API and Hackage quality, and the API reference is served from GitHub Pages. Publication waits on maintainer review.
+
 ## Friday 11th
 
 ### Modernize contributor tooling (PV)
